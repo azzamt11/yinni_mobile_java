@@ -1,4 +1,4 @@
-package eu.darken.androidjavastarter.main.ui.fragment;
+package io.yinni.yinnimobile.main.ui.fragment;
 
 import android.support.v4.app.Fragment;
 
@@ -11,8 +11,8 @@ import org.mockito.Mock;
 import org.mockito.junit.MockitoJUnitRunner;
 
 import dagger.android.AndroidInjector;
-import eu.darken.androidjavastarter.R;
-import eu.darken.mvpbakery.injection.ManualInjector;
+import io.yinni.yinnimobile.R;
+import io.yinni.mvpbakery.injection.ManualInjector;
 import testhelper.FragmentTestRule;
 
 import static android.support.test.espresso.Espresso.onView;

@@ -1,4 +1,4 @@
-package eu.darken.androidjavastarter.main.ui;
+package io.yinni.yinnimobile.main.ui;
 
 
 import android.app.Activity;
@@ -16,12 +16,12 @@ import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
 
 import dagger.android.AndroidInjector;
-import eu.darken.androidjavastarter.ExampleApplicationMock;
-import eu.darken.androidjavastarter.R;
-import eu.darken.androidjavastarter.main.ui.fragment.ExampleFragmentComponent;
-import eu.darken.androidjavastarter.main.ui.fragment.ExampleFragmentPresenter;
-import eu.darken.mvpbakery.injection.ComponentSource;
-import eu.darken.mvpbakery.injection.ManualInjector;
+import io.yinni.yinnimobile.ExampleApplicationMock;
+import io.yinni.yinnimobile.R;
+import io.yinni.yinnimobile.main.ui.fragment.ExampleFragmentComponent;
+import io.yinni.yinnimobile.main.ui.fragment.ExampleFragmentPresenter;
+import io.yinni.mvpbakery.injection.ComponentSource;
+import io.yinni.mvpbakery.injection.ManualInjector;
 
 import static android.support.test.espresso.Espresso.onView;
 import static android.support.test.espresso.assertion.ViewAssertions.matches;

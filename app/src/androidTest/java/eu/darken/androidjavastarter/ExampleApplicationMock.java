@@ -1,8 +1,8 @@
-package eu.darken.androidjavastarter;
+package io.yinni.yinnimobile;
 
 import android.app.Activity;
 
-import eu.darken.mvpbakery.injection.ManualInjector;
+import io.yinni.mvpbakery.injection.ManualInjector;
 
 public class ExampleApplicationMock extends App {
 

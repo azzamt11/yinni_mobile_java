@@ -7,8 +7,8 @@ import android.support.v4.app.FragmentTransaction;
 
 import junit.framework.Assert;
 
-import eu.darken.androidjavastarter.FragmentTestActivity;
-import eu.darken.mvpbakery.injection.ManualInjector;
+import io.yinni.yinnimobile.FragmentTestActivity;
+import io.yinni.mvpbakery.injection.ManualInjector;
 
 public class FragmentTestRule<FragmentT extends Fragment> extends ActivityTestRule<FragmentTestActivity> {
 

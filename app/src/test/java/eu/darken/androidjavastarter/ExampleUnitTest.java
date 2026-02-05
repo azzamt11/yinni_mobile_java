@@ -1,4 +1,4 @@
-package eu.darken.androidjavastarter;
+package io.yinni.yinnimobile;
 
 import org.junit.Test;
 
